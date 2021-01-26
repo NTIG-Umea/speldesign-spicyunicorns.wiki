@@ -6,7 +6,7 @@ Detta projekt var i en större grupp av 5-6 personer som antingen gick teknik el
 
 ## Bakgrund
 
-De tekniker jag har använt mig av är visual studio code. Planerings arbetet gick helt okej, Jag och Christian hade ju lite ideér sen innan vi pratade med estetarna, vi delade med oss av dem och brainstorma lite mer där vi skrev ner i dokumentet och skissade på papper olika designer och pratade om hur spelet skulle va uppbyggt generellt.Feedbacken fick vi från Jens och var verkligen en bra sak att få, det fick iallafall mig att se vad som man själv inte hade tänkt på saknades. Tester
+De tekniker jag har använt mig av är visual studio code. Planerings arbetet gick helt okej, Jag och Christian hade ju lite ideér sen innan vi pratade med estetarna, vi delade med oss av dem och brainstorma lite mer där vi skrev ner i dokumentet och skissade på papper olika designer och pratade om hur spelet skulle va uppbyggt generellt. Feedbacken/testen fick vi från Jens och var verkligen en bra sak att få, det fick iallafall mig att se vad som man själv inte hade tänkt på saknades.
 
 ## Positiva erfarenheter
 
