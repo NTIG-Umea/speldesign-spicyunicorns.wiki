@@ -21,3 +21,6 @@ Det som kunde förbättras var teamworket, kommunikationen mellan kodare och des
 ## Sammanfattning
 
 Så slutsatsen man kan dra av detta är att det var roligt med detta och kom med några lärdomar. Spelet som helhet var ganska roligt, det funkar och det är relativt roligt. Såklart det finns saker man kunde ha lagt till och gjort bättre i koden, sedan delat upp arbetet mer mellan de som programmerat. 
+
+Skriven av Isak Edlund TE18 
+28-01-2021
